@@ -9,7 +9,7 @@
 **2026 年7月21日 Gemini 3.6 Flash 发布上线！！**
 **2026 年9月2日 Gemini 3.8 Flash 发布上线！！**
 
-本文详细介绍如何在国内使用 Gemini 以及其最新模型能力。  
+本文详细介绍如何在国内使用 Gemini 以及其最新模型能力。 如果想了解如果在国内使用 Gemini 可以访问Gemini中文版 [gemini-cnblogs.com](https://www.gemini-cnblogs.com)
 
 ## Gemini 国内可用方案
 
@@ -29,8 +29,6 @@
 - **Google AI Studio 官网首页**：[https://aistudio.google.com](https://aistudio.google.com) 
 
 > 请认准上述是ChatGPT官网唯一渠道
-
-![Gemini 3.5 官网首页](../public/images/gemini-3-5-home.png)
 
 ## 什么是 Gemini？
 
